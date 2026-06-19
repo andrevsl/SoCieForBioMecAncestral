@@ -1,0 +1,6 @@
+{
+  "name": "SocieFor Biomecânica & Ancestralidade",
+  "description": "Estimação de origens genéticas, históricas e adaptativas a partir da análise fenotípica e biomecânica de fotos do corpo (rosto, olhos, pernas, joelhos) baseada no método SocieFor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
